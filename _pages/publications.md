@@ -7,6 +7,7 @@ author_profile: true
 *denotes the Co-First Authorship, #denotes the Corresponding Author
 
 ## 2027
+* *SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction*.<br/> Zheng Fang, Hongyang He, **Daizong Liu#**, Yundi Hong, Xuanyu Liu, Zehua Du, Ruohan Zhang.<br/> AAAI Conference on Artificial Intelligence, **[AAAI2027]**
 * *Affect-Preserving Diffusion Perturbations for Trustworthy Affective Computing*.<br/> Zhongliang Guo, Yan Lin, Chun Tong Lei, Yifei Qian, Shuai Zhao, Liangfei Zhang, **Daizong Liu#**, Lei Fang, Ognjen Arandelović, Chun Pong Lau.<br/> IEEE Transactions on Affective Computing, **[TAFFC]**
 
 ## 2026
