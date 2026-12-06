@@ -21,6 +21,7 @@ My broad research interests include Multimodal Reasoning, 3D Point Cloud Percept
 
 Latest News
 ======
+* [2026/12] One paper is accepted by TMM!
 * [2026/12] One paper is accepted by AAAI 2027!
 * [2026/11] One paper is accepted by IJCV!
 * [2026/10] I will serve as an Area Chair for ICML 2027!
