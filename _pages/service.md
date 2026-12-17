@@ -13,6 +13,7 @@ layout: archive
 * International Conference on Learning Representations (ICLR): 2026, 2027
 * International Conference on Machine Learning (ICML): 2027
 * AAAI Conference on Artificial Intelligence (AAAI): 2027
+* ACM International Conference on Multimedia (ACM MM): 2027
 * ACL Rolling Review (ARR): 2026
 * International Joint Conference on Artificial Intelligence (IJCAI): 2026, 2027
 
